@@ -1,0 +1,22 @@
+Column_Name,Description,Data_Type
+CustomerID,Unique customer identifier,Categorical / ID
+Gender,Customer-reported gender category,Categorical
+SeniorCitizen,Whether customer is a senior citizen,Binary numeric
+Partner,Whether customer has a partner,Categorical binary
+Dependents,Whether customer has dependents,Categorical binary
+TenureMonths,Number of months customer has stayed,Numeric integer
+PhoneService,Whether phone service is subscribed,Categorical binary
+MultipleLines,Whether multiple phone lines are subscribed,Categorical
+InternetService,Internet service type,Categorical
+OnlineSecurity,Whether online security add-on is subscribed,Categorical
+OnlineBackup,Whether online backup add-on is subscribed,Categorical
+DeviceProtection,Whether device protection is subscribed,Categorical
+TechSupport,Whether technical support add-on is subscribed,Categorical
+StreamingTV,Whether streaming TV add-on is subscribed,Categorical
+StreamingMovies,Whether streaming movies add-on is subscribed,Categorical
+Contract,Customer contract duration,Categorical
+PaperlessBilling,Whether paperless billing is enabled,Categorical binary
+PaymentMethod,Customer payment method,Categorical
+MonthlyCharges,Recurring monthly customer charge,Numeric decimal
+TotalCharges,Accumulated charges over customer tenure,Numeric decimal
+Churn,Whether customer left the company,Target / binary categorical
